@@ -1,0 +1,35 @@
+/**
+ * 设置 h1 标题的样式
+ * 将 h1 标题的字体大小设置为 1.5em
+ */
+h1 {
+    /* 设置 h1 标题的字体大小为 1.5em */
+    font-size: 1.5em;
+}
+
+/**
+ * 设置 h2 标题的样式
+ * 将 h2 标题的字体大小设置为 1.3em
+ */
+h2 {
+    /* 设置 h2 标题的字体大小为 1.3em */
+    font-size: 1.3em;
+}
+body{
+	/* 设置基础字体大小为 small 尺寸 */
+	font-size:small;
+	/* 设置首选字体为 Verdana，备用字体为 Helvetica 和 Arial */
+	font-family: Verdana, Helvetica, Arial;
+	/* 设置行高为字体大小的 1.6 倍 */
+	line-height: 1.6em;
+}
+.guarantee{
+	/* 设置边框颜色为白色 */
+	border-color:red;
+	/* 设置边框宽度为1像素 */
+	border-width:3px;
+	/* 设置边框样式为虚线 */
+	border-style:dashed;
+	/* 设置背景颜色为#a7cece（青绿色） */
+	background-color:#a7cece;
+}

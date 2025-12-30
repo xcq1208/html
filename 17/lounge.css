@@ -1,0 +1,141 @@
+<<<<<<< HEAD
+/**
+ * 设置页面主体样式
+ */
+body {
+    /* 设置字体大小为小 */
+    font-size: small; /* 新的属性值，请自行了解 */
+    /* 设置字体族为 Verdana、Helvetica 或 Arial */
+    font-family: Verdana, Helvetica, Arial;
+}
+
+/**
+ * 设置 h1 和 h2 标题的样式
+ */
+h1, h2 {
+    /* 将标题颜色设置为青绿色，使其与 logo 更搭配 */
+    color: #007e7e; /* 将标题设置为一种青绿色，使他和 logo 更相合 */
+}
+
+/**
+ * 设置 h1 标题的样式
+ */
+h1 {
+    /* 设置字体大小为 1.5em */
+    font-size: 1.5em;
+}
+
+/**
+ * 设置 h2 标题的样式
+ */
+h2 {
+    /* 设置字体大小为 1.3em */
+    font-size: 1.3em;
+}
+
+/**
+ * 再次设置页面主体样式，去除内边距和外边距
+ */
+body {
+    /* 设置内边距为 0% */
+    padding: 0%;
+    /* 设置外边距为 0% */
+    margin: 0%;
+}
+
+/**
+ * 再次设置页面主体样式，添加行高
+ */
+body {
+    /* 设置字体大小为小 */
+    font-size: small;
+    /* 设置字体族为 Verdana、Helvetica 或 Arial */
+    font-family: Verdana, Helvetica, Arial;
+    /* 设置行高为 1.6em */
+    line-height: 1.6em;
+}
+
+/**
+ * 设置 .guarantee 类元素的样式
+ */
+.guarantee {
+    /* 设置边框颜色为白色 */
+    border-color: white;
+    /* 设置边框宽度为 10px */
+    border-width: 2px;
+    /* 设置背景颜色为 #aba7ce */
+    background-color: #a7cece;
+    /* 设置内边距为 25px */
+    padding: 25px;
+    /* 设置外边距为 30px */
+    margin: 30px;
+}
+
+/**
+ * 再次设置 .guarantee 类元素的样式，添加背景图片和修改边框样式
+ */
+.guarantee {
+    /* 设置背景图片为 images/background.gif */
+    background-image: url(images/background.gif);
+    /* 设置右侧外边距为 250px */
+    margin-right: 250px;
+    /* 设置边框样式为虚线边框 */
+    border-style: dashed;
+}
+/**
+ * 继续设置 .guarantee 类元素的样式，修改边框样式并添加圆角
+ */
+.guarantee {
+    /* 设置边框样式为实线边框 */
+   
+    /* 设置边框颜色为白色 */
+    border-color: white;
+    /* 设置右上角边框圆角为 2em */
+    border-top-right-radius: 2em;
+    /* 设置左下角边框圆角为 2em */
+    border-bottom-left-radius: 2em;
+		background-repeat: no-repeat;
+		background-position: top left;
+		padding:25px;
+		padding-left:80px;
+}
+
+=======
+h1 {
+    /* 设置 h1 标题的字体大小为 1.5em */
+    font-size: 1.5em;
+}
+h2 {
+    /* 设置 h2 标题的字体大小为 1.3em */
+    font-size: 1.3em;
+}
+body{
+	/* 设置基础字体大小为 small 尺寸 */
+	font-size:small;
+	/* 设置首选字体为 Verdana，备用字体为 Helvetica 和 Arial */
+	font-family: Verdana, Helvetica, Arial;
+	/* 设置行高为字体大小的 1.6 倍 */
+	line-height: 1.6em;
+}
+.guarantee{
+	/* 设置边框颜色为白色 */
+	border-color:yellow;
+	/* 设置边框宽度为1像素 */
+	border-width:3px;
+	/* 设置边框样式为虚线 */
+	border-style:dashed;
+	/* 设置背景颜色为#a7cece（青绿色） */
+	background-color:#a7cece;
+	background-image: url(images/background.gif);
+	background-repeat: no-repeat;
+	background-position: top left;
+	padding:25px;
+	padding-left:80px;
+	margin-right:250px;
+	border-style: dashed;
+    /* 使用 border-top-right-radius 和 border-bottom-right-radius 替代 border-right-radius */
+    border-top-right-radius: 3em;
+    border-top-right-radius: 2em;
+	border-bottom-left-radius: 2em;
+}
+>>>>>>> 2b06c6bd4e03990c8d1b54028b962cba9369d16d

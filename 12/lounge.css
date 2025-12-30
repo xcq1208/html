@@ -1,0 +1,44 @@
+/* 定义段落样式 */
+p {
+  /* 注释掉的字体设置，可选择使用 'Segoe Script' 字体 */
+  /* font-family: 'Segoe Script'; */
+  /* 设置段落文本颜色为栗色 */
+  color:maroon;
+  /* 设置段落字体大小为视口宽度的 2% */
+  font-size: 2vw;
+}
+
+/* 定义 h1 和 h2 标题的通用样式 */
+h1, h2 {
+  /* 设置 h1 和 h2 标题的字体为 'Cascadia Mono' */
+  font-family: "Cascadia Mono";
+  /* 设置 h1 和 h2 标题的文本颜色为灰色 */
+  color:gray;
+  /* 注释掉的底部边框设置，可选择添加 1 像素宽的黑色底部边框 */
+  /* border-bottom: 1px solid black; */
+  /* 设置 h1 和 h2 标题的字体大小为 1.4 倍根元素字体大小 */
+  font-size: 1.4rem;
+}
+
+/* 定义 h1 标题的特定样式 */
+h1 {
+  /* 设置 h1 标题的字体大小为 2 倍根元素字体大小 */
+  font-size: 2rem;
+  /* 为 h1 标题添加 1 像素宽的黑色底部边框 */
+  border-bottom: 1px solid black;
+}
+
+/* 设置页面主体的字体为 'Segoe Script' */
+body {
+  color: royalblue;
+	color: rgb(65, 105, 225);
+	color: #4169E1CC;
+	color: rgba(39,177,182,0.8);
+	color: #2735b6cc;
+}
+
+
+/* 设置 HTML 根元素的字体大小为 20 像素 */
+html {
+  font-size: 20px;
+}

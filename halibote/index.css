@@ -1,0 +1,125 @@
+body{
+  padding: 0px;
+  margin: 0px;
+}
+
+
+.xy{
+  border: solid 0px;
+  background-color: rgb(1, 1, 33);
+  padding-top: 50px;
+  padding-bottom: 50px;
+  padding-left: 50px;
+  padding-right: 50px;
+  height: 515px;
+}
+.one{
+  border: 1px solid hsl(0, 0%, 100%);/*边框*/
+  color: #ffffff;/*颜色*/
+  border: 1px solid #696b78;/*边框*/
+  padding-top: 50px;
+  padding-bottom: 50px;
+  padding-left: 140px;
+  padding-right: 140px;
+  margin-left: auto;
+  margin-right: auto;
+  position: relative;/*相对路径*/
+}
+
+a{
+  color: #ffffff;
+  text-decoration: none;/*取消超链接下滑线*/
+  font-size: 14px;
+}
+
+two,p{
+  color: rgb(159, 161, 173);/*下半部分字体颜色*/
+}
+.divider{
+  background-color: #353643;
+  border: 2px;
+  height: 1px;
+}
+.halibote{
+  float: right;
+}
+.three{
+  float: right;
+  margin-top: 18px;
+  
+  
+}
+.four{
+  border: solid rgb(0, 0, 27);
+  font-weight: 400;
+  font-size: 14px;
+  margin-top: 10px;
+  width: 700px;
+}
+.ul{
+  align-items: flex-start;
+  padding: 0px;
+
+}
+.Press{
+  margin-top: 15px;
+}
+.table{
+  position: relative;
+  margin: 0px;
+  width: 80%;
+}
+.two{
+  position: relative;
+  margin-top: 20px;
+}
+.onee{
+  padding-bottom: 30px;
+}
+.xiaoshipin{
+  padding-right: 10px;
+}
+.douyin{
+  padding-right: 10px;
+}
+.f{
+  padding-right: 10px;
+}
+.xiangji{
+  padding-right: 10px;
+}
+table{
+  font-size: 35px;
+  font-weight: 500;
+  
+}
+.Terms{
+  position: absolute;
+  right: 610px;
+  bottom: 50px;
+}
+.Children{
+  position: absolute;
+  right: 225px;
+  bottom: 50px;
+}
+.Ad{
+  position: absolute;
+  right: 666px;
+  bottom: 20px;
+}
+.Legals{
+  position: absolute;
+  right: 342px;
+  bottom: 20px;
+}
+.Privacy{
+  position: absolute;
+  right: 622px;
+  bottom: -10px;
+}
+.Starting{
+  position: absolute;
+  right: 246px;
+  top: 50px;
+}

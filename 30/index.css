@@ -1,0 +1,18 @@
+body{
+    padding: 0px;
+    margin: 0px;
+    background-color: #f1908c;
+}
+.start{
+    border: 5px outset rgb(115, 32, 32);
+    width: auto;
+    height: 200px;
+    padding: 0px;
+    margin-right: 50px;
+    margin-left: 50px;
+    background-color: #961c19;
+}
+.start h1{
+    font-family: Segoe Print;
+    text-align: center; /*文字居中*/
+}
